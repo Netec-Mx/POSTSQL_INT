@@ -11,7 +11,7 @@ Te damos la bienvenida a la **plataforma de laboratorios** del curso **PostgreSQ
 
 Cada uno de estos laboratorios está diseñado para ofrecerte una experiencia práctica. Haz clic en los enlaces para comenzar.
 
-### [Práctica 1. Manejo de transacciones](Capitulo01)
+### [Práctica 1. Manejo de transacciones y commit de dos fases](Capitulo01)
 - Reforzar los conocimientos fundamentales del lenguaje SQL mediante la conexión a una base de datos PostgreSQL, la creación de estructuras básicas (tablas) y la ejecución de consultas simples.
 
 - ⏱️**Duración estimada**: 60 min.

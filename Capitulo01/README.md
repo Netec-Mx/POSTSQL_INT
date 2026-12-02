@@ -1,4 +1,4 @@
-# Práctica 1. Manejo de transacciones
+# Práctica 1. Manejo de transacciones y commit de dos fases
 
 <br/><br/>
 
