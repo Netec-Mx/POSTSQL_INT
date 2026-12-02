@@ -15,6 +15,11 @@ Al finalizar la práctica, serás capaz de:
 <br/>
 <br/>
 
+## Duración aproximada
+- 120 minutos.
+
+<br/>
+
 ## Objectivo visual
 
 

@@ -218,13 +218,13 @@ sudo chmod 700 /var/lib/postgresql/18/main
 
 **Paso 7.** Inicia PostgreSQL:
 
-	`sudo systemctl start postgresql`
+`sudo systemctl start postgresql`
 
 <br/>
 
 **Paso 8.** Verifica `logs` y estado:
 
-	`tail -f /var/log/postgresql/postgresql-18-main.log`
+`tail -f /var/log/postgresql/postgresql-18-main.log`
 
 <br/><br/>
 
